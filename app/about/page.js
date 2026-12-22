@@ -1,0 +1,1 @@
+export default function Page(){return <main className='page'><div className='kicker'>ABOUT</div><h1>UmairDev Agency</h1><p className='muted'>Founded by Muhammad Umair Uddin, a full-stack developer in Karachi, Pakistan. We help small businesses look premium online and turn visitors into customers with VIP 3D design, clear content and fast websites.</p></main>}

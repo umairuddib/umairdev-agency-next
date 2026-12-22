@@ -1,0 +1,1 @@
+import Cards from '../../components/Cards';export default function Page(){return <main className='page'><div className='kicker'>SERVICES</div><h1>What We Do</h1><Cards/></main>}

@@ -1,0 +1,2 @@
+'use client';
+export default function DeleteLeadButton({createdAt}){async function del(){if(!confirm('Delete this lead?'))return;await fetch('/api/leads',{method:'DELETE',headers:{'Content-Type':'application/json'},body:JSON.stringify({createdAt})});location.reload()}return <button onClick={del} style={{background:'#b91c1c',color:'#fff',border:0,borderRadius:8,padding:'6px 12px',cursor:'pointer'}}>Delete</button>}
